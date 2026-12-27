@@ -34,7 +34,7 @@ floating point, sampling, randomness, or external package.
    over all `2^(19-1)` sign patterns. Fixing the root sign to `+1` by symmetry,
    Gray-code enumeration visits all `2^(20-2) = 262,144` non-root flip patterns
    of `L`, computes `best = max sum_j |sum_i sign_i A[i][j]|`, and returns
-   `(C(19,2) - best) / 2`. It is run in both orientations `(L, R)` and `(R, L)`.
+   `(C(20,2) - best) / 2`. It is run in both orientations `(L, R)` and `(R, L)`.
 3. Method 2 is independent: it enumerates all non-root layouts of `L`, and for
    each layout minimizes over the independent flips of every internal vertex of
    `R` by summing `min(x_v, a_v*b_v - x_v)`, where `x_v` counts pairs across the
