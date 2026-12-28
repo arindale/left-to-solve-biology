@@ -8,7 +8,7 @@ crossing number `crt(T) = 237` over all layouts. The certified interval is
 `[237, 237]`, giving `gamma(34) >= 237` for this witness. It makes no claim that
 237 is the exact value of `gamma(34)`.
 
-The witness is new: starting from the 33-leaf witness in PR #1420 (which extends back to the 25-leaf witness of PR #256), graft leaf 31 as a matched cherry at leaf 27 of L and leaf 16 of R, then graft leaf 32 at leaf 10 of L and leaf 13 of R. There is no published
+The witness is new: starting from the 33-leaf witness in PR #1420 (which extends back to the 25-leaf witness of PR #256), graft leaf 33 as a matched cherry at leaf 14 of L and leaf 0 of R. There is no published
 explicit baseline for `n = 34` among the open PRs at submission time.
 
 ## Witness
